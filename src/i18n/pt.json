@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "experience": "Experiência",
+    "education": "Formação",
+    "skills": "Competências",
+    "tools": "Ferramentas",
+    "publications": "Publicações",
+    "contact": "Contato",
+    "downloadCV": "Baixar CV"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "role": "Engenheiro de Software | Full Stack Developer",
+    "description": "Desenvolvedor apaixonado por criar soluções inovadoras com foco em qualidade e experiência do usuário."
+  },
+  "experience": {
+    "title": "Experiência Profissional",
+    "present": "Presente"
+  },
+  "education": {
+    "title": "Formação Acadêmica"
+  },
+  "skills": {
+    "title": "Competências"
+  },
+  "publications": {
+    "title": "Publicações Acadêmicas"
+  },
+  "languages": {
+    "title": "Idiomas",
+    "intermediate": "Intermediário"
+  },
+  "tools": {
+    "title": "Ferramentas & DevOps",
+    "categories": {
+      "vcs": "Controle de Versão",
+      "devops": "DevOps",
+      "cicd": "CI/CD",
+      "database": "Bancos de Dados"
+    }
+  },
+  "softSkills": {
+    "title": "Soft Skills",
+    "teamwork": "Trabalho em Equipe",
+    "methodologies": "Metodologias Ágeis"
+  },
+  "footer": {
+    "contact": "Entre em Contato",
+    "rights": "Todos os direitos reservados."
+  }
+}

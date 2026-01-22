@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "tools": "Tools",
+    "publications": "Publications",
+    "contact": "Contact",
+    "downloadCV": "Download CV"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "role": "Software Engineer | Full Stack Developer",
+    "description": "Passionate developer focused on creating innovative solutions with emphasis on quality and user experience."
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "present": "Present"
+  },
+  "education": {
+    "title": "Education"
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "publications": {
+    "title": "Academic Publications"
+  },
+  "languages": {
+    "title": "Languages",
+    "intermediate": "Intermediate"
+  },
+  "tools": {
+    "title": "Tools & DevOps",
+    "categories": {
+      "vcs": "Version Control",
+      "devops": "DevOps",
+      "cicd": "CI/CD",
+      "database": "Databases"
+    }
+  },
+  "softSkills": {
+    "title": "Soft Skills",
+    "teamwork": "Teamwork",
+    "methodologies": "Agile Methodologies"
+  },
+  "footer": {
+    "contact": "Get in Touch",
+    "rights": "All rights reserved."
+  }
+}
